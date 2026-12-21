@@ -1,5 +1,5 @@
-# Sử dụng Tomcat 9 và Java 17
-FROM tomcat:9.0-jdk17-openjdk-slim
+# Sử dụng Tomcat 9 và Java 17 (Temurin hỗ trợ Linux cgroup v2)
+FROM tomcat:9.0-jdk17-temurin
 
 # Xóa ứng dụng mặc định để nhẹ máy
 RUN rm -rf /usr/local/tomcat/webapps/*
